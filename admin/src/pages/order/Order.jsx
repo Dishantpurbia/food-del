@@ -2,7 +2,6 @@ import React from 'react'
 import "./Order.css"
 import { useState, useContext } from 'react'
 import axios from 'axios';
-import { StoreContext } from '../../../../frontend/src/context/StoreContext'
 import { toast } from 'react-toastify';
 import { useEffect } from 'react';
 import { assets } from '../../assets/assets';
