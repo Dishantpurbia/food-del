@@ -1,0 +1,56 @@
+.myorders{
+    margin: 30px 0px;
+}
+
+.container{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.parent{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 2fr 1fr;
+    align-items: center;
+    font: 14px;
+    gap: 30px;
+    border: 1px solid tomato;
+    padding: 10px 20px;
+    border-radius: 4px;
+    color: #454545;
+}
+
+.myorders img{
+    width: 50px ;
+}
+
+button {
+    border: none;
+    padding: 10px 10px ;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.myorders p span{
+    color: tomato;
+}
+
+.myorders p b{
+    font-weight: 500;
+    color: #454545;
+}
+
+@media (max-width:900px) {
+    .parent{
+        grid-template-columns: 1fr 2fr 1fr;
+        row-gap: 5px;
+        font-size: 12px;
+    }
+
+    button{
+        font-size: 10px;
+    }
+}

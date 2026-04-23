@@ -1,0 +1,51 @@
+.parent{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+    margin: 30px 0px;
+    gap: 30px;
+    border: 1px solid tomato;
+    border-radius: 4px;
+    padding: 20px;
+    font-size: 14px;
+    color: #505050;
+    align-items: start;
+}
+
+.adress{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.name{
+    margin-top: 10px;
+}
+
+.items ,.name{
+    font-weight: 500;
+    color: black;
+}
+
+select{
+    background-color: #ffe8e4;
+    border: 1px solid tomato;
+    width: max(10vw ,120px);
+    padding: 5px 8px;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+@media (max-width:1000px) {
+    .parent{
+        padding: 10px;
+        grid-template-columns: 0.5fr 2fr 1fr;
+        font-size: 15px 8px;
+    }
+    select{
+        padding: 5px;
+        font-size: 12px;
+    }
+    .parent img{
+        width: 40px;
+    }
+}
+

@@ -1,0 +1,58 @@
+.Header{
+    height: 34vw;
+    margin: 30px auto;
+    background: url('/header_img.png') no-repeat;
+    background-size: contain;
+    position: relative;
+}
+
+.Header-contain{
+    position:absolute;
+    gap: 1.5vw;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    max-width: 40vw;
+    left: 6vw;
+    bottom: 10%;
+    animation: fadein 3s;
+}
+
+.Header-contain h2{
+    font-weight: 500;
+    color: white;
+    font-size: max(4.5vw,22px);
+}
+
+.Header-contain p{
+    color: wheat;
+    font-size: 1vw;
+}
+
+.Header-contain button{
+    color: #747474;
+    border: none;
+    padding: 1vw 2.3vw;
+    border-radius: 50px;
+    font-size: max(1vw,13px);
+    background-color: white;
+}
+
+@media (max-width:1050px) {
+   
+    .Header-contain{
+        max-width: 45%;
+    }
+}
+
+@media (max-width:750px) {
+    .Header-contain{
+        max-width: 65%;
+    }
+    .Header-contain p{
+        display: none;
+    }
+    .Header-contain button{
+        padding: 2vw 4vw;
+    }
+}

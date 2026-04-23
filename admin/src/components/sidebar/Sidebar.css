@@ -1,0 +1,41 @@
+.sidebar{
+    width: 18%;
+    min-height: 100vh;
+    border: 1.5px solid #a9a9a9;
+    border-top: 0;
+    font-size: max(15px, 1vw);
+}
+.sidebar_options{
+    padding-top: 25%;
+    padding-left: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.side_option{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #a9a9a9;
+    border-radius: 3px 0px 0px 3px;
+    padding: 4% 6%;
+    border-right: 0px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.side_option.active {
+    background-color: #fff0ed;
+    border-color: tomato;
+}
+
+@media (max-width:800px) {
+    .side_option p{
+        display: none;        
+    }
+}
+
+.side_option.active{
+    background-color: rgb(234, 143, 51);
+}

@@ -1,0 +1,76 @@
+.login-popup{
+    position: absolute;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    background-color: #00000090;
+    display: grid;
+}
+
+.popup-container{
+    place-self: center;
+    width: max(23vw,330px);
+    color: #808080;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    padding: 25px 30px;
+    gap: 25px;
+    animation: fadein 0.5s;
+    font-size: 14px;
+}
+
+.popup-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+
+.popup-title img{
+    width: 16px;
+    cursor: pointer;
+}
+
+.popup-inputes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.popup-inputes input{
+    outline: none;
+    border: 1px solid #c9c9c9c9;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.popup-container button{
+    outline: none;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: tomato;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.popup-condition{
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    margin-top: -15px;
+}
+
+.popup-condition input{
+    margin-top: 5px;
+}
+
+.popup-container span{
+    font-weight: 500;
+    color: tomato;
+    cursor: pointer;
+}
+
+
